@@ -1,0 +1,5 @@
+{
+  "name": "Life Safety Studio",
+  "description": "An automated educational tool for identifying hazards, near-miss events, and risky daily activities using Gemini AI to promote proactive safety awareness.",
+  "requestFramePermissions": []
+}
